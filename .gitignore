@@ -1,0 +1,14 @@
+# Node & Frontend
+node_modules/
+dist/
+.env
+
+# Python & Backend
+__pycache__/
+*.pyc
+venv/
+env/
+smartcampus.db
+
+# OS Files
+.DS_Store
